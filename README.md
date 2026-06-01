@@ -1,8 +1,8 @@
-# Time Series Analysis — Spring 2025
+# Time Series — Spring 2025
 
 > Graduate-level coursework covering classical and modern time series methods, from AR/ARMA/ARIMA models to GARCH volatility modeling, Bayesian inference, and a full empirical midterm project on financial data.
 
-**Course**: Time Series Analysis (Spring 2025)  
+**Course**: Time Series (Spring 2025)  
 **Program**: MBA (Management & Economics), Graduate Institute  
 **Student ID**: 312709045
 
