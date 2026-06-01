@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+statsmodels
+arch
+pmdarima
+scikit-learn
+ruptures
+jupyter
